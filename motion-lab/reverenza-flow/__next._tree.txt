@@ -4,10 +4,9 @@
 :HL["/reverenza-editorial-preview/_next/static/media/d236bb4c0caf68e4-s.p.14og3_uq6yls0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/reverenza-editorial-preview/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/reverenza-editorial-preview/_next/static/media/faf223fcebdab05f-s.p.0rrr4v4rsoo3q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/reverenza-editorial-preview/_next/static/chunks/2icecblnxwz6m.css","style"]
-:HL["/reverenza-editorial-preview/_next/static/chunks/2qhbgpwmvry-k.css","style"]
-:HL["/reverenza-editorial-preview/_next/static/chunks/2ejzkpjq2q1r0.css","style"]
+:HL["/reverenza-editorial-preview/_next/static/chunks/0k90lzl8gfftp.css","style"]
+:HL["/reverenza-editorial-preview/_next/static/chunks/0-0y3_sj-v9df.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"reverenza-flow","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"motion-lab","h":96,"c":"$Q2"}]]
-0:{"b":"6MCon1lcWYOZcyyngk7Oq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MRA_XAyLSMQtHwsTlgfbT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
